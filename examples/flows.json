@@ -1,0 +1,1 @@
+{"flows":{"browser":{"redirected":1,"refused":0,"served":4},"crawler":{"redirected":0,"refused":1,"served":2},"scanner":{"redirected":0,"refused":4,"served":0},"tool":{"redirected":1,"refused":0,"served":1}},"malformed":0,"total":14}

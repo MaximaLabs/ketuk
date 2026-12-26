@@ -1,0 +1,7 @@
+source        served  redirected   refused     total
+browser            4           1         0         5
+crawler            2           0         1         3
+tool               1           1         0         2
+scanner            0           0         4         4
+total              7           2         5        14
+malformed: 0

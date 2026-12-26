@@ -1,0 +1,12 @@
+[package]
+name = "ketuk"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.83"
+license = "MIT"
+description = "Offline, aggregate web access log flows"
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["std"] }
+flate2 = "1"
+serde_json = "1"
